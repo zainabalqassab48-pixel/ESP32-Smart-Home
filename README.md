@@ -1,8 +1,10 @@
 # ESP32 Smart Home Controller 🏠💡
 
+![ESP32 Smart Home wiring diagram](esp32_wiring_matched_to_code.png)
+
 Control 4 LEDs (standing in for home appliances) from a **web page** on any phone or laptop, or from **physical push buttons** on the board. Every change is pushed to all open browsers instantly using **Server-Sent Events**, so the page always shows the real state without refreshing.
 
-Built by following the "[VIDEO TITLE]" tutorial by [CREATOR NAME] ([watch on YouTube](https://www.youtube.com/watch?v=4bpU2V0kms8)), then adapted to my own circuit.
+Built by following the "ESP32-based Home Automation: A Beginner's Guide" tutorial by [DIY TechRush](https://www.youtube.com/@DIYTechRush) ([watch on YouTube](https://www.youtube.com/watch?v=4bpU2V0kms8)), then adapted to my own circuit.
 
 ## Features
 
@@ -45,7 +47,7 @@ Built by following the "[VIDEO TITLE]" tutorial by [CREATOR NAME] ([watch on You
 
 ## How to run
 
-1. Open `ESP32-Smart-Home/ESP32-Smart-Home.ino` in the Arduino IDE.
+1. Download `ESP32-Smart-Home.ino` and open it in the Arduino IDE (if it asks to create a folder for the sketch, click OK).
 2. Put your Wi-Fi name and password in these lines:
    ```cpp
    const char *ssid     = "YOUR_WIFI_NAME";
@@ -78,4 +80,4 @@ Built by following the "[VIDEO TITLE]" tutorial by [CREATOR NAME] ([watch on You
 
 ## Credits
 
-Based on the tutorial by [CREATOR NAME] – [YouTube video](https://www.youtube.com/watch?v=4bpU2V0kms8).
+Based on the tutorial by [DIY TechRush](https://www.youtube.com/@DIYTechRush) – [YouTube video](https://www.youtube.com/watch?v=4bpU2V0kms8).
